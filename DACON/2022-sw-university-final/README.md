@@ -3,7 +3,7 @@
 > [DACON] SW Centered AI Competetion </br>
 > Solution of [한밭대학교] AIM. Lab. team </br>
 
-Prize : 🥉10th (10/77) </br>
+Prize : Encouragement Prize · 8th (8/77) on the final leaderboard </br>
 Valid Accuracy : 96.209 </br>
 Private Score : 93.343 </br>
 
